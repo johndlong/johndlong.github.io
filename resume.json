@@ -29,13 +29,14 @@
     {
       "company": "Slack",
       "position": "Senior Software Engineer, Test Infrastructure",
-      "location": "Remote, SC",
+      "location": "Remote, NC",
       "startDate": "2024-02-05",
       "highlights": [
+        "Built custom demand adaptive scaling controller for CI workers; supporting 6x increase in CI growth with < 10% job pending time",
+        "Migrated CI system from homegrown middleware system to native Buildkite Dynamic Pipelines",
         "Improved cloning operations by ~85% by switching to reference repo based process",
         "Supported inclusive language efforts by refactoring CI system to support main as a default branch",
-        "Resolved persistent issue of dropped webwooks by correlating it to our deployment process using Grafana",
-        "Reduced risk of test framework regressions by introducing type checking and python native installation process"
+        "Resolved persistent issue of dropped webwooks by correlating it to our deployment process using Grafana"
       ]
     },
     {
@@ -48,7 +49,6 @@
         "Owned test automation and release CI/CD around the F5 Aspen Mesh product",
         "Expanded role to include developing features, from development of a Kubernetes controller to improvements regarding failover and garbage collection issues",
         "Contributed to migration of delivery mechanism from Helm/Docker registry to OCI-based registry",
-        "Participated in on-call rotation, helped with triaging escalations, and developed automated tests to reproduce discovered issues",
         "Worked with various build tooling (Bazel, Go tool chains) to apply CVE fixes and leverage build caching to reduce build times by 50%",
         "Migrated CI/CD processes from Jenkins to CircleCI and then later CircleCI to Prow",
         "Increased test and platform coverage across various Kubernetes platforms and versions",
